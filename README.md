@@ -81,7 +81,7 @@ By ensuring **automation, security, and real-time tracking**, the system enhance
 ---
 
 ## 👩‍💻 Author  
-**Sadia Liaqat Ali**  
+**Rahul Kumar **  
 Aspiring Full-Stack Developer & Database Designer  
 
 💼 [GitHub Portfolio](https://github.com/rahul9561)  
